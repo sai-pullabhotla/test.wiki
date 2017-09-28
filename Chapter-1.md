@@ -5,3 +5,12 @@ To create a paragraph, simply create a block of text that is not separated by on
 * List Item
 * List Item
 * List Item
+
+Sample Code 
+
+```java
+public class User {
+  private long id;
+}
+```
+
